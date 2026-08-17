@@ -1,0 +1,21 @@
+{
+  "name": "superpowers-antigravity",
+  "version": "1.0.0",
+  "description": "An agentic skills framework & software development methodology for Google Antigravity.",
+  "author": "Antigravity Community",
+  "homepage": "https://github.com/obra/superpowers",
+  "skills": [
+    "skills/superpowers-brainstorming",
+    "skills/superpowers-tdd",
+    "skills/superpowers-systematic-debug",
+    "skills/superpowers-verification",
+    "skills/superpowers-writing-plans",
+    "skills/superpowers-executing-plans",
+    "skills/superpowers-subagent-dev",
+    "skills/superpowers-git-worktree",
+    "skills/superpowers-code-review"
+  ],
+  "rules": [
+    "rules/superpowers-governor.md"
+  ]
+}
